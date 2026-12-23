@@ -1,6 +1,6 @@
 <div align="center">
 
-# Manjiman
+# remoholic
 
 **Android camera tuning & GCam XML configs.**
 
