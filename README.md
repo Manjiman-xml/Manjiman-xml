@@ -1,6 +1,6 @@
 <div align="center">
 
-# ramaholic
+# Ramaholic
 
 **Android camera tuning & GCam XML configs.**
 
