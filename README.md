@@ -25,3 +25,4 @@ Sharing tested Google Camera setups for phones with Camera2 API (HAL 3) support.
 ### Reach out
 
 Found a bug or want to request a tweak for your phone? Open an issue on [Gcam-lmc-xml-file](https://github.com/Manjiman-xml/Gcam-lmc-xml-file/issues).
+
