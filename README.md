@@ -1,6 +1,6 @@
 <div align="center">
 
-# remoholic
+# ramaholic
 
 **Android camera tuning & GCam XML configs.**
 
